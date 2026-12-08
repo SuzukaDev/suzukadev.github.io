@@ -47,3 +47,5 @@ print_debug_resource_weight: true # If true, shows a 'weight' field in the debug
 #       date: 2024-02-18T13:04:30+0100
 #       weight: 20
 ---
+
+{{< video url="DXIII Making Off.mp4" autoplay=true mute=true loop=true >}}
