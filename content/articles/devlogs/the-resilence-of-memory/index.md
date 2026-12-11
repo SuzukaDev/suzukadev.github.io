@@ -452,7 +452,7 @@ I also find it interesting to ask them what they think about an image. It **help
 #### AI's answer 
 {{< box_warning >}}
 <!-- We should have in mind that is usually programmed for being very accomodating with the user and it will sugarcoat a lot their answers, even when explicitely asking for "being completely honest". -->
-We should keep in mind that it is usually programmed to be very accommodating towards the user, and it will often sugarcoat its answers, even when explicitly asked to “be completely honest”. So I personally **<u>never fully trust its positive criticism</u>**.
+We should keep in mind that it is programmed to be VERY accommodating towards the user, and it will sugarcoat its answers, even when explicitly asked to “be completely honest”. So I personally **<u>never fully trust its positive criticism</u>**. But still find it a curious experiment, to be honest.
 {{< /box_warning >}}
 
 {{< details "AI's answer" >}}
