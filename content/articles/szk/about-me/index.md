@@ -220,29 +220,60 @@ As a person, I think I tend to be very self-critical. Aalways (absolutely always
 
 
 ## Thoughts about AI
-I think that our current context makes it propper that I add some lines about AI.
+<!-- I think that our current context makes it propper that I add some lines about AI.
 Personally, I think it's a powerful tool (and I think no one can deny it), but I think it has to be used wisely.
 
-One of my maing problems with AI, is that the more we use it, the more we have to use it, because by using it we avoid learning the skills to make things without it.
+One of my maing problems with AI, is that the more we use it, the more we have to continue using it, because by depending on it we avoid learning the skills to make things without its assistance.
 
-I think is nice for using it for research or as an assistant for little tasks, but for more than that... I'm not a big fan.
-
-
-For me, the joy of "creating things" is not only about "to obtain something" as a result. Is about the "journey", the new things I learn during the process, and the feeling of being proud about it at the end. The feeling of "well, I struggled a lot while doing this, but I was finally able to do it!".
-
-<!-- To solve a problem coding -->
+I think is nice for using it for research or as an assistant for little tasks, but for more than that... I'm not the biggest fan.
 
 
-<!-- Working on a project (no matter its nature/form/medium) is a great opportunity to learn new things (to learn about skill, about a topic, about yourself, etc). Curiosity plays a big role in my life since at the end it's some kind of fuel that makes you see the world with awe.is a big -->
+For me, the joy of "creating things" is not only about "to obtain something" as a result. Is about the "journey", **the new things I learn during the process**, and the feeling of being proud about it at the end. The feeling of "well, I struggled a lot while doing this, but I was finally able to do it!".
+
 
 Working on a project, regardless of its nature, form, or medium, is a great opportunity to learn new things, whether it's about a particular skill, a specific topic, or even yourself. Curiosity plays a big role in my life because, ultimately, it's a kind of fuel that allows me to see the world with a sense of wonder. And is that sense of wonder what keeps us creating.
 
 Personally I'm deeply against generative content made with AI. Not only because it was trained with stolen material, but also because it screams "I don't care about this".
 And I can't expect anyone else to "care" about something I created if I'm the first one that didn't care about it, by using generative content.
-<!-- I would neither feel comfortable or proud to say I did something, if in reality it was made by AI. -->
+I would neither feel comfortable or proud to say I did something, if in reality it was made by AI.
 
-At the end, we become what or those to whom we dedicate our time. If everything is possible, and everything is easy, then nothing costs anything. If our greatest task is to create a prompt for AI to do everything, then we are all incredibly replaceable, and creating would no longer have any meaning, because for me, creating means leaving a piece of yourself, your personality, your worldview, etc., in order to connect with others. In that respect, AI is and always will be useless, because it will always lack of personality.
+At the end, we become what or those to whom we dedicate our time. If everything is possible, and everything is easy, then nothing costs anything. If our greatest task is to create a prompt for AI to do everything, then we are all incredibly replaceable, and **creating would no longer have any meaning**, because for me, creating means leaving a piece of yourself, your personality, your worldview, etc., in order to connect with others. In that respect, AI is and always will be useless, because it will always lack of personality.
 
+
+My second big problem with... not AI perse, but the world that AI is shaping is that we are going more and more to a world where the main goal is to produce, and to be productive, for producing more. In that sense, we will never be able to compete with a machine, so, if we don't adapt it, we are "dead". But with that it comes the sad scenario where we are just as valuable as our suscription/tier for whatever AI company is.
+
+Our capacity to think, create, and produce will become tied to the tier of AI subscription we can afford, and we will be productive as long as we have tokens to spare. In this sense, thought itself has become commodified. And in that sense, I think is horrible.
+
+I personally value to travel lightly. To depend on myself, and on my skills, and on what I've learned. Game development is such a diverse job, with many different skills to tackle. I personally spent my limited time in this world tryign to be the best I could be in different areas. And I kinda feel sad that it feels we are going to a world where knowledge or skills doesn't matter much anymore.
+
+To end on a more positive note, deep inside I do also think that the past is often idealized. When I look back to some of my old projects, I think that I can't recall foundly some moments where I was stuck on a problem for days, the headaches, going to bed thinking on how to solve X, etc.
+
+My wish is that we could use it wisely, to build a better world for everyone. -->
+
+
+Given the current context, I think it's appropriate to add a few thoughts about AI.
+
+Personally, I think it's a powerful tool (I don't think anyone can deny that). However, I also believe it needs to be used wisely.
+
+One of my main concerns is that the more we rely on AI, the more dependent we become on it. By delegating tons of work to AI, we risk missing out on the opportunity to develop the skills needed to do those things by ourselves.
+
+I think it's great for research and as an assistant for smaller tasks, but when it comes to more than that, I'm not the biggest fan. And the reason is because **I want to continue to develop myself**.
+
+For me, the joy of creating something isn't just about "obtaining something". It's about the journey, the things I learn during the process, and the feeling of being proud of what I've accomplished. It's that feeling of "I strugled a lot while doing this, but I was finally able to do it!".
+
+Working on a project (no matter its nature or medium), is a great opportunity to learn new things, whether about a particular skill, a subject, or even yourself. Curiosity plays a big role in my life because it's what allows me to see the world with a sense of wonder. And that sense of wonder is what keeps us creating.
+
+I'm also deeply opposed to AI generated content, specially when it comes to art. Not only because of the way those systems have been trained, but also because **I strugle to connect with something when I feel that little care or intention went into creating it**. I wouldn't feel particularly comfortable or proud claiming something as my own if most of the creative work has been done by an AI.
+
+I think that at the end of the day we become what we dedicate our time to. If our main contribution is simply to write prompts for AI to do the actual work, we risk losing not only valuable skills but also part of what makes creating meaningful. For me, creating is about leaving a piece of yourself in what you make (your personality, your experiences, your worldview). It's about making something that allows you to connect with others. And that is something I don't think AI can replace.
+
+My concerns aren't only limited to AI itself, but also to the kind of world it's helping to shape. In my opinion, we're moving towards a world increasingly focused on productivity, where the main goal seems to be producing more and faster. We will never be able to compete with machines on those terms, and I worry about what that means for us. **Our ability to think, create, and produce could become increasingly tied to the subscription tiers we can afford of a certain AI company, and our productivity limited by the tokens we have to spare. In that sense, even thought itself will become commodified, and I find that quite troubling.**
+
+I personally value travelling light: being able to depend on myself, my skills, and what I've learned. Game development is such a diverse field, with so many different skills to explore. I spent lots of my limited time in this world becoming as capable as I can in different areas (and I continue in that journey). It makes me a little sad to imagine a future where knowledge and skills might matter less and less.
+
+That said, I also think we tend to idealize the past. Looking back at some of my old projects, I don't necessarily miss the days spent stuck on a problem, the headaches, or going to bed thinking about how to solve something. Those weren't always pleasant experiences, either.
+
+Ultimately, I don't think we need to reject AI or any technological progress. My hope is simply that we learn to use these tools wisely, without losing sight of the value of learning, creating, and doing things by ourselves. I'd like to think we can use them to build a better world for everyone.
 ---
 
 

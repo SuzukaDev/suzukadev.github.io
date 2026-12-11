@@ -274,20 +274,31 @@ En lo **personal**, creo que tiendo a ser muy crítico (siempre (absolutamente s
 Dado el contexto, creo que no está de más que añada lo que pienso de la IA.
 Creo que es una herramienta muy poderosa (creo que nadie puede negarlo), pero creo que tiene que ser usada "sabiamente".
 
-Uno de mis mayores problemas con la IA, es que cuanto más la usamos, más tenemos que seguir usándola, porque nos ahorra el tener que aprender las habilidades necesarias para hacer cosas sin ella.
+Uno de mis mayores problemas con la IA, es que cuanto más la usamos, más dependientes nos hacemos de ella, porque nos evita el tener que aprender las habilidades necesarias para hacer cosas sin su ayuda.
 
-En mi opinión, creo que está bien usarla para buscar información, o como una especie de asistente para tareas pequeñas. Por lo demás, no soy muy fan de la IA.
+En mi opinión, creo que está bien usarla para buscar información, o como una especie de asistente para tareas pequeñas. Por lo demás, no soy el mayor fan de la IA. Y **la principal razón es que quiero seguir 'desarrollandome' a mí mismo.**
 
 Para mí, lo bueno de "hacer cosas" no es solo el resultado final, lo que obtienes tras el proceso. Es el proceso en sí, todo lo que aprendes durante el desarrollo, y el sentimiento de sentirte orgulloso una vez lo has acabado.
 
-Trabajar en un proyecto (sin importar su naturaleza o medio) al final es una oportunidad para aprender cosas nuevas (ya sea una habilidad, algún tema en cuestión, o incluso acerca de ti mismo). La curiosidad es muy importante para mí, es una especie de combustible que te ayuda a ver el mundo con asombro. Y es dicho asombro lo que nos mantiene con ganas de crear.
+Trabajar en un proyecto (sin importar su naturaleza o medio) al final es una (gran) oportunidad para aprender cosas nuevas (ya sea una habilidad, algún tema en cuestión, o incluso acerca de ti mismo). La curiosidad es muy importante para mí, es una especie de combustible que te ayuda a ver el mundo con asombro. Y es dicho asombro lo que nos mantiene con ganas de crear.
 
 Estoy bastante en contra de la creación de contenido con IA. No solo porque ésta haya sido entrenada con material robado, sino porque su uso emite la sensación de "esto me importa tres pepinos", y pese a que haga cosas correctas, suelen ser cosas sin alma, genéricas.
-Y no puedo esperar que alguien se preocupe de algo que yo haya hecho si yo mismo soy el primero al que le ha importado tres pepinos. 
+Y no puedo esperar que alguien se preocupe o conecte de algo que yo haya hecho si yo mismo soy el primero al que le ha importado tres pepinos. 
 
 <!-- Además, creo que jamás me sentiré orgulloso o cómodo de decir -->
 
-Al final somos aquello o aquell@s a l@s que dedicamos nuestro tiempo. Si todo es posible, y todo se hace fácil, al final nada cuesta. Si nuestra mayor labor es crear un 'prompt' para que la IA lo haga todo, al final todos somos tremendamente reemplazables y el crear ya no tendría sentido, porque para mi el crear implica dejar un pedacito de ti, de tu personalidad, de tu forma de ver el mundo, etc, con el fin de conectar con los demás. En ese aspecto, la IA es y será siempre inservible, pues siempre carecerá de personalidad.
+<!-- Al final somos aquello o aquell@s a l@s que dedicamos nuestro tiempo. Si todo es posible, y todo se hace fácil, al final nada cuesta. Si nuestra mayor labor es crear un 'prompt' para que la IA lo haga todo, al final todos somos tremendamente reemplazables y el crear ya no tendría sentido, porque para mi el crear implica dejar un pedacito de ti, de tu personalidad, de tu forma de ver el mundo, etc, con el fin de conectar con los demás. En ese aspecto, la IA siempre estará por debajo, pues siempre carecerá de personalidad. -->
+Al final somos aquello o aquell@s a l@s que dedicamos nuestro tiempo. Si nuestra mayor labor es crear 'prompts' para que la IA lo haga todo, al final indica que somos tremendamente reemplazables y el crear ya no tendría sentido, porque para mi el crear implica dejar un pedacito de ti, de tu personalidad, de tu forma de ver el mundo, etc, con el fin de conectar con los demás. En ese aspecto, la IA siempre estará por debajo, pues siempre carecerá de personalidad.
+
+Mis preocupaciones no se limitan solo a la IA en sí, sino también al tipo de mundo que está ayudando a moldear. En mi opinión, nos dirigimos hacia un mundo cada vez más centrado en la productividad, donde el objetivo principal parece ser producir más y más rápido. Nunca podremos competir con las máquinas en esos términos, y me preocupa lo que puede significar para nosotros. **Creo que nuestra capacidad de pensar, crear y producir podría quedar cada vez más ligada a los niveles de suscripción que podamos pagar de una determinada empresa de IA, y nuestra productividad se verá limitada por los 'tokens' que tengamos disponibles. Viene a ser al final la mercantilización del razonamiento. Y eso me resulta bastante inquietante.**
+
+Personalmente valoro el "viajar ligero"; el depender de mí mismo, de mis habilidades, de todo lo que he aprendido. El desarrollo de videojuegos es un campo muy diverso, con muchísimas habilidades diferentes por explorar y aprender. He dedicado gran parte de mi limitado tiempo en este mundo a perfeccionar mis habilidades en distintas áreas (y sigo y seguiré siempre en ese camino), por lo que me entristece un poco imaginar un futuro donde el conocimiento y las habilidades importen cada vez menos.
+
+Dicho esto, también creo que tendemos a idealizar el pasado. Al recordar algunos de mis proyectos antiguos, no necesariamente echo de menos los días atascado en un problema, los dolores de cabeza o irme a la cama pensando en cómo resolverlo, etc. Cualquier herramienta que te ayude a resolver un problema y ser más feliz, al final inevitablemente es bienvenida.
+
+En definitiva, no creo que debamos rechazar la IA (ni ningún progreso tecnológico). Lo único que espero es que aprendamos a usar estas herramientas con sensatez, sin perder de vista el valor de aprender, crear y hacer las cosas por nosotros mismos. Me gustaría pensar que podemos usarlas para construir un mundo mejor para todos.
+
+---
 
 <!-- If you have got until here, thank you, I appreciate it. -->
 Si has llegado hasta aquí, **te lo agradezco**.
