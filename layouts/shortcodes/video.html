@@ -10,6 +10,7 @@ loop/l = (bool) Loops the video. Default: false
 muted/m = (bool) Mute the video. Default: false
 class/cls = (string) Custom css class.
 css = (string) Custom css code.
+caption/text = (string) caption for the video
 
 
 NOTE: Html do NOT allow to autoplay videos not muted.
@@ -35,6 +36,14 @@ Example:
 {{- $muted_flag := (or (.Get 4) (.Get "muted") (.Get "m")) | default false -}}
 {{- $css_class := (or (.Get "class") (.Get "cls")) | default false -}}
 {{- $css := (.Get "css") -}}
+{{- /*  CAPTION  */ -}}
+{{- $caption := or (.Get "caption") (.Get "text") | default "" -}}
+{{- $italic := (.Get "italic") | default true -}}
+{{- $tag := "span" | safeHTMLAttr -}}
+{{- if $italic -}}
+    {{- $tag = "em" | safeHTMLAttr -}}
+{{- end -}}
+
 
 
 {{- $video_url := partial "utils/get-resource-url.html" (dict "context" . "url" $_video_url) -}}
@@ -54,6 +63,11 @@ Example:
 	
 {{- /*  <br>  */ -}}
 {{- /*  <video {{with $css_class}} class='{{.}}'{{end}} {{with $controls_flag}} controls {{end}} {{with $autoplay_flag}} autoplay='' muted='' {{end}} {{ $muted | safeHTMLAttr -}} {{with $loop_flag}} loop {{end}} {{with $css}} style='{{$css | safeCSS}}'{{end}}><source src="{{ $video_url -}}" type="video/mp4"></video>  */ -}}
+
+{{- if $caption -}}
+	<figure class="figure-caption">
+{{- end -}}
+
 <video{{- with $css_class }} class="{{ . }}"{{- end -}}
 {{- with $controls_flag }} controls{{- end -}}
 {{- with $autoplay_flag }} autoplay muted{{- end -}}
@@ -62,3 +76,9 @@ Example:
 {{- with $css }} style="{{ $css | safeCSS }}"{{- end -}}>
   <source src="{{ $video_url }}" type="video/mp4">
 </video>
+
+{{- if $caption -}}
+	{{- $html := printf "<figcaption class='figure-caption'><%s>%s</%s></figcaption>" $tag ($caption | markdownify) $tag -}}
+	{{- $html | safeHTML -}}
+	</figure>
+{{- end -}}
