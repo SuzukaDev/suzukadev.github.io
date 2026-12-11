@@ -52,3 +52,13 @@ print_debug_resource_weight: true # If true, shows a 'weight' field in the debug
 
 # related_pages = [""] # If set, these pages (up to 3) will be displayed in the related section for this page. Useful when you want to be sure that a page appears as related
 ---
+
+
+{{< video v="TRoM-720x1280-x4-60fps-v5.mp4" class="pixel-art no-box-shadow" c=false css="height: 95vh" autoplay=true loop=true >}}
+
+{{< video v="dex-x5-v2-day-cycle.mp4" class="pixel-art no-box-shadow" c=false css="height: 95vh" autoplay=true loop=true >}}
+
+{{< video v="Dexter-idle-animation-V2-ColorGrading-contrast.mp4" class="pixel-art no-box-shadow" c=false css="height: 95vh" autoplay=true loop=true >}}
+
+
+> Thanks for stopping by.

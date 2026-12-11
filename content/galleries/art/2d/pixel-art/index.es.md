@@ -56,4 +56,8 @@ print_debug_resource_weight: true # Si es verdadero, muestra un campo 'weight' e
 <!-- {{< img_caption img="dex-v2-20ms.webp" class="pixel-art no-box-shadow" css_image="width:55vh;height:auto;" >}} -->
 
 
-{{< video v="dex-x5-v2-day-cycle.mp4" class="pixel-art no-box-shadow" c=false css="width:55vh;height:auto;" autoplay=true loop=true >}}
+<!-- {{< video v="dex-x5-v2-day-cycle.mp4" class="pixel-art no-box-shadow" c=false css="width:55vh;height:auto;" autoplay=true loop=true >}} -->
+
+{{< video v="TRoM-720x1280-x4-60fps-v5.mp4" class="pixel-art no-box-shadow" c=false css="height: 95vh" autoplay=true loop=true >}}
+
+{{< video v="dex-x5-v2-day-cycle.mp4" class="pixel-art no-box-shadow" c=false css="height: 95vh" autoplay=true loop=true >}}
