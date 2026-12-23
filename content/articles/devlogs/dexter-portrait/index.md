@@ -302,7 +302,9 @@ These timelapses were **made using my own tool for timelapses**! [**SZK Timelaps
 
 ## Final Image(s)
 
-{{< img_caption "Dexter Portrait (final).png" >}}
+<!-- {{< img_caption "Dexter Portrait (final).png" >}} -->
+<!-- {{< img_caption "Dexter Portrait (final) (Edit)-6.jpg" >}} -->
+{{< img_caption "Dexter Portrait (final) Blend73.jpg" >}}
 
 {{< details "Other versions I liked" >}}
 It was very hard for me to decide between these 3:
