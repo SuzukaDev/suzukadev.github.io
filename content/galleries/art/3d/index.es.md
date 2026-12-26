@@ -50,3 +50,18 @@ print_debug_resource_weight: true # Si es verdadero, muestra un campo 'weight' e
 
 {{< video url="DXIII Making Off.mp4" autoplay=true mute=true loop=true >}}
 
+- Modelando 3D **desde 2010**.
+- Experiencia tanto con flujos de trabajo **PBR como Non-PBR**.
+- Experiencia con **shaders, materiales PBR y texturas pintadas a mano (hand-painted)**.
+- Experiencia en **esculpido 3D**.
+- **Amplia experiencia transformando ilustraciones 2D de otros artistas en modelos 3D**, conservando y capturando su estilo artístico original.
+- Experiencia con **rigging y animación**.
+- **Extra:** Experiencia desarrollando *addons* personalizados para Blender con el fin de **crear mis propias herramientas**.
+    > <ins>**Nota:** Todos mis complementos fueron desarrollados antes de la llegada de la IA</ins> (es decir, fueron diseñados y programados íntegramente por mí).
+
+**Al trabajar en 3D, presto especial atención a:**
+
+- El detalle y los acabados.
+- La creación de modelos/***assets* 3D funcionales y optimizados**, con una topología limpia y una geometría eficiente.
+- Entender las necesidades y objetivos específicos del proyecto, aportando soluciones que contribuyan a mejorar su resultado.
+<!-- - Comprender las necesidades especificas del proyecto y contribuir con cada modelo, textura, etc. a mejorarlo. -->

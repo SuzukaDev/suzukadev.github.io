@@ -49,3 +49,18 @@ print_debug_resource_weight: true # If true, shows a 'weight' field in the debug
 ---
 
 {{< video url="DXIII Making Off.mp4" autoplay=true mute=true loop=true >}}
+
+- Modelling **since 2010**.
+- Experience with both **PBR** and **Non-PBR**.
+- Experience with **shaders, PBR materials, and also hand painted textures**.
+- Experience in **Sculpting**.
+<!-- - Plenty of **experience transferring other people's 2D art into 3D**, while capturing their style. -->
+- Extensive **experience translating other people's 2D artwork into 3D**, while preserving and capturing their original style.
+- Experience with **Rigging** and **Animation**.
+- **Plus**: Experience doing custom Blender addons for **developing my own tools**. 
+	> <ins>**Note**: All my addons were made before AI</ins> (that means, 100% designed and coded by myself).
+
+When modelling in 3D, I put special attention into:
+- Detail and polish.
+- Creating usable, optimized assets with clean topology and efficient geometry.
+- Understanding the project's specific needs and objectives, while providing solutions that contribute to improving the final result.
