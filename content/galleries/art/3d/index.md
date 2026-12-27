@@ -54,10 +54,9 @@ print_debug_resource_weight: true # If true, shows a 'weight' field in the debug
 - Experience with both **PBR** and **Non-PBR**.
 - Experience with **shaders, PBR materials, and also hand painted textures**.
 - Experience in **Sculpting**.
-<!-- - Plenty of **experience transferring other people's 2D art into 3D**, while capturing their style. -->
 - Extensive **experience translating other people's 2D artwork into 3D**, while preserving and capturing their original style.
 - Experience with **Rigging** and **Animation**.
-- **Plus**: Experience doing custom Blender addons for **developing my own tools**. 
+- **Plus**: Experience doing custom Blender addons for **developing [my own tools]({{< ref "tags/blender-addon" >}})**. 
 	> <ins>**Note**: All my addons were made before AI</ins> (that means, 100% designed and coded by myself).
 
 When modelling in 3D, I put special attention into:

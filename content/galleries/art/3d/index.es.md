@@ -56,7 +56,7 @@ print_debug_resource_weight: true # Si es verdadero, muestra un campo 'weight' e
 - Experiencia en **esculpido 3D**.
 - **Amplia experiencia transformando ilustraciones 2D de otros artistas en modelos 3D**, conservando y capturando su estilo artístico original.
 - Experiencia con **rigging y animación**.
-- **Extra:** Experiencia desarrollando *addons* personalizados para Blender con el fin de **crear mis propias herramientas**.
+- **Extra:** Experiencia desarrollando *addons* para Blender con el fin de **crear [mis propias herramientas]({{< ref "tags/blender-addon" >}})**.
     > <ins>**Nota:** Todos mis complementos fueron desarrollados antes de la llegada de la IA</ins> (es decir, fueron diseñados y programados íntegramente por mí).
 
 **Al trabajar en 3D, presto especial atención a:**
